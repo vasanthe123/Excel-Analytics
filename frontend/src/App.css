@@ -1,0 +1,56 @@
+.container {
+  text-align: center;
+  padding: 20px;
+}
+
+.title {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  padding: 10px 20px;
+  margin: 10px;
+  background-color: #4cafef;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #357abd;
+}
+.container {
+  text-align: center;
+  padding: 20px;
+}
+
+.title {
+  margin-bottom: 20px;
+}
+
+.btn {
+  padding: 10px 15px;
+  margin: 10px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.chart-switcher button {
+  margin: 5px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.chart-block {
+  margin: 30px auto;
+  width: 80%;
+}
+
+.stats {
+  margin-top: 10px;
+  text-align: left;
+}
+
